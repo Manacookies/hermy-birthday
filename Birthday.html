@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A little something for you 🌸</title>
+
+<style>
+
+body {
+    margin: 0;
+    background: #fff1f5;
+    font-family: Georgia, serif;
+    color: #604152;
+}
+
+.card {
+    width: 80%;
+    max-width: 850px;
+    margin: 60px auto;
+    background: white;
+    padding: 55px;
+    border-radius: 28px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+    text-align: center;
+}
+
+/* I wanted the flowers to feel like decoration on a card */
+.flower {
+    position: absolute;
+    font-size: 35px;
+}
+
+.one {
+    top: 25px;
+    left: 35px;
+    transform: rotate(-15deg);
+}
+
+.two {
+    top: 35px;
+    right: 40px;
+    transform: rotate(10deg);
+}
+
+.three {
+    bottom: 30px;
+    left: 50px;
+    transform: rotate(8deg);
+}
+
+.four {
+    bottom: 25px;
+    right: 45px;
+    transform: rotate(-12deg);
+}
+
+h1 {
+    color: #c06c84;
+    font-size: 45px;
+}
+
+h2 {
+    color: #b56576;
+    margin-top: 40px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px 0;
+}
+
+button {
+    background: #c06c84;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 25px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ad5b75;
+}
+
+.note {
+    display: none;
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.small {
+    font-size: 15px;
+    opacity: 0.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<div class="card">
+
+    <div class="flower one">🌸</div>
+    <div class="flower two">🌷</div>
+    <div class="flower three">🌺</div>
+    <div class="flower four">🌼</div>
+
+
+    <h1>Happy Birthday ✨</h1>
+
+    <p>
+        I made this little page for you because I wanted to create something
+        that was a bit different.
+    </p>
+
+    <p>
+        It is nothing huge or perfect, but it is something I made with you in mind.
+    </p>
+
+
+    <button onclick="showBirthdayNote()">Open it 🌷</button>
+
+
+    <div class="note" id="birthdayNote">
+
+
+        <p>
+            <b>11th July 2026</b>
+        </p>
+
+
+        <p>
+            I wasn't really sure how to start this because there are a lot of
+            things I want to say, and sometimes words just don't feel like enough.
+            But today is your day, and I wanted to make something that shows how
+            much you mean to me.
+        </p>
+
+
+        <p>
+            Looking through our old messages and seeing all the things we have
+            talked about reminded me how many little moments we have collected
+            together. Some memories might seem small, but those are often the ones
+            that end up meaning the most.
+        </p>
+
+
+        <p>
+            I honestly didn't know how to put everything into one message.
+            There are so many things I could mention, but I think the most
+            important thing is that I am grateful that I got to meet you.
+        </p>
+
+
+        <p>
+            If we were together in person, maybe I would have an easier time
+            showing my appreciation. I could just give you something, spend time
+            with you, or make you laugh.
+        </p>
+
+
+        <p>
+            But I know that you are not someone who is made happy by expensive
+            things or material gifts. You are someone who deserves effort,
+            thought, and something that comes from the heart.
+        </p>
+
+
+        <p>
+            So I made this little place for you.
+            A small piece of the internet that is just here to celebrate you
+            and remind you that someone is thinking about you.
+        </p>
+
+
+        <h2>Thank you 🌸</h2>
+
+
+        <p>
+            Thank you for all the conversations, the laughs, the random moments,
+            and for being someone I am grateful to have in my life.
+        </p>
+
+
+        <p>
+            Even if I cannot be there with you today, I hope you have an amazing
+            birthday and that you remember how special you are.
+        </p>
+
+
+        <p>
+            I hope this year brings you happiness, good memories, and many reasons
+            to smile.
+        </p>
+
+
+        <h2>Happy Birthday Hermy💗</h2>
+
+
+        <p class="small">
+            Made with love and appreciation
+        </p>
+
+
+    </div>
+
+</div>
+
+
+
+<script>
+
+function showBirthdayNote() {
+    document.getElementById("birthdayNote").style.display = "block";
+}
+
+</script>
+
+
+</body>
+</html>
